@@ -1,0 +1,10 @@
+docker-compose up -d
+docker-compose up -d --build
+docker-compose down -v
+docker-compose restart
+
+docker buildx build --platform linux/amd64,linux/arm64 -t rahulmachra/goals-app-back .
+docker push rahulmachra/goals-app-back:latest
+
+docker buildx build -f Dockerfile.prod --platform linux/amd64 -t rahulmachra/goals-app-front .
+docker push rahulmachra/goals-app-front:latest

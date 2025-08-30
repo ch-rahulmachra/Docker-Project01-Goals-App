@@ -1,0 +1,17 @@
+logs
+*.log
+logs/**/*.log
+backend/debug.log
+frontend/debug.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.pem
+*.ppk
+.aws/
+*.crt
+*.key
+/dist
+/build
