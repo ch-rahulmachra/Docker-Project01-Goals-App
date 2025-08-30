@@ -1,0 +1,11 @@
+├── backend/
+    ├── Dockerfile
+├── env/
+├── frontend/
+    ├── Dockerfile
+    ├── Dockerfile.prod
+├── ScreenShots/
+├── usedCommands.txt
+├── docker-compose.yml
+├── .gitignore
+└── README.md

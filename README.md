@@ -52,18 +52,6 @@ This project combines almost everything I’ve learned in the DevOps journey:
 **Security**
 	•	Role-based DB access
 	•	Secure credentials via env vars
-**Project Structure**
-    ├── backend/
-        ├── Dockerfile
-    ├── env/
-    ├── frontend/
-        ├── Dockerfile
-        ├── Dockerfile.prod
-    ├── ScreenShots/
-    ├── usedCommands.txt
-    ├── docker-compose.yml
-    ├── .gitignore
-    └── README.md
 
 ⸻
 
