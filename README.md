@@ -25,30 +25,37 @@ The app is designed with security and scalability in mind:
 
 ## 🛠️ Skills & Tools Used
 This project combines almost everything I’ve learned in the DevOps journey:
+
 **Docker**
 	•	Multi-container architecture
 	•	Multi-stage builds
 	•	Dockerfiles & Docker Compose
 	•	Bind mounts & named volumes
 	•	Docker commands for build, run, logs, networking
+
 **Docker Hub**
 	•	Publishing custom images
 	•	Versioned tags & repo management
+
 **Environment Variables**
 	•	Dynamic configuration for backend/frontend
 	•	Secure database credentials
+
 **Networking**
 	•	Service discovery in Docker Compose
 	•	AWS ECS networking with load balancers
+
 **AWS ECS**
 	•	Clusters
 	•	Task definitions
 	•	Services & tasks
 	•	Load balancers & target groups
+
 **MongoDB Atlas**
 	•	Managed database for production
 	•	Network access control
 	•	User with restricted read/write permissions
+
 **Security**
 	•	Role-based DB access
 	•	Secure credentials via env vars
